@@ -2,8 +2,8 @@
     {
         "type": "git",
         "url": "https://github.com/zefr0x/aleym_core",
-        "commit": "0df7243c1acfa2409c5602f912c3c9ee93c9ea35",
-        "dest": "flatpak-cargo/git/aleym_core-0df7243"
+        "commit": "3c7ab098f05d6aa6e71f12ecf7cd2eb734bde8b1",
+        "dest": "flatpak-cargo/git/aleym_core-3c7ab09"
     },
     {
         "type": "git",
@@ -79,7 +79,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/aleym_core-0df7243/.\" \"cargo/vendor/aleym_core\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/aleym_core-3c7ab09/.\" \"cargo/vendor/aleym_core\""
         ]
     },
     {
