@@ -11,7 +11,7 @@ sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
 
 build-options:
-  append-path: "/usr/lib/sdk/node24/bin:/usr/lib/sdk/rust-stable/bin"
+  append-path: /usr/lib/sdk/node24/bin:/usr/lib/sdk/rust-stable/bin
 
 command: run.sh
 
@@ -64,8 +64,8 @@ modules:
       - ./cargo-sources.json
       - type: git
         url: https://github.com/ali-al-ismail/aleym_api
-        tag: v1.1.1
-        commit: 74ddb55a4dd11f2b670d13576bb21ba4065cbac0
+        tag: v1.1.2
+        commit: 59e995e4879a00cf3ffc99e4317b7babfb91d443
         x-checker-data:
           type: git
           version-scheme: semantic
